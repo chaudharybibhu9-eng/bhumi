@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhumidhara - The Future of Multi-GI Commerce</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Unicons for clean icons -->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
+</head>
+<body>
+    <!-- Background Canvas for Particles/Glow -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-text">Bhumidhara</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#vision">Vision</a></li>
+            <li><a href="#innovations">Innovations</a></li>
+            <li><a href="#map">Explore Map</a></li>
+            <li><a href="#global">Global Impact</a></li>
+            <li><a href="#why">Why</a></li>
+            <li><a href="#future">Future</a></li>
+            <li><a href="#" id="open-store-nav" class="store-nav-link"><i class="uil uil-store"></i> Online Store</a></li>
+            <li>
+                <button id="cart-nav-btn" class="cart-nav-btn" aria-label="Open Cart">
+                    <i class="uil uil-shopping-cart"></i>
+                    <span id="cart-badge" class="cart-badge hidden">0</span>
+                </button>
+            </li>
+        </ul>
+        <a href="#ecosystem" class="nav-btn">Explore Ecosystem</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="glitch-text" data-text="Bhumidhara">Bhumidhara</h1>
+            <p class="subtitle">The Future of Multi-GI Commerce</p>
+            <a href="#ecosystem" class="cta-primary">Explore Ecosystem</a>
+        </div>
+        <div class="hero-glow"></div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+        <div class="container reveal">
+            <div class="section-header">
+                <span class="accent-tag">The Core</span>
+                <h2 class="glow-heading">What is Bhumidhara?</h2>
+            </div>
+            <div class="about-card glass-panel">
+                <p>Bhumidhara is a multi-GI digital platform designed to create a transparent and self-reliant marketplace. It connects producers and buyers directly, eliminates middlemen, and promotes authentic Swadeshi products across agriculture, handicrafts, textiles, and other GI domains. By utilizing modern technology, we ensure fair trade, preserve local cultural heritage, empower rural artisans, and guarantee the absolute origin and quality of every product.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission -->
+    <section class="section vision-mission" id="vision">
+        <div class="container reveal">
+            <div class="grid-2">
+                <div class="vm-card glass-panel floating">
+                    <i class="uil uil-eye card-icon"></i>
+                    <h3>Vision</h3>
+                    <p>Our vision is to build a transparent, technology-driven and self-reliant ecosystem centered around GI products, enabling fair trade and direct market access.</p>
+                </div>
+                <div class="vm-card glass-panel floating delay-1">
+                    <i class="uil uil-rocket card-icon"></i>
+                    <h3>Mission</h3>
+                    <p>Empower producers with fair pricing and direct market access.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ecosystem Workflow -->
+    <section class="section workflow-section" id="ecosystem">
+        <div class="container reveal">
+            <div class="section-header center">
+                <span class="accent-tag">Process</span>
+                <h2 class="glow-heading">Ecosystem Workflow</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="uil uil-map-marker-shield"></i></div>
+                    <div class="timeline-content glass-panel">
+                        <h4>GI Identification</h4>
+                        <p>Identify authentic GI products</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="uil uil-chart-line"></i></div>
+                    <div class="timeline-content glass-panel">
+                        <h4>Live Mandi Pricing</h4>
+                        <p>Real-time market price insights</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="uil uil-users-alt"></i></div>
+                    <div class="timeline-content glass-panel">
+                        <h4>Direct Buyer Connection</h4>
+                        <p>Connect producers with buyers</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="uil uil-transaction"></i></div>
+                    <div class="timeline-content glass-panel">
+                        <h4>Transparent Transactions</h4>
+                        <p>Secure and trackable payments</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Innovations -->
+    <section class="section innovations" id="innovations">
+        <div class="container reveal">
+            <div class="section-header">
+                <span class="accent-tag">Features</span>
+                <h2 class="glow-heading">Platform Innovations</h2>
+            </div>
+            <div class="grid-3">
+                <div class="feature-card glass-panel" data-id="multi-gi">
+                    <i class="uil uil-layers"></i>
+                    <h4>Multi-GI Unified Platform</h4>
+                </div>
+                <div class="feature-card glass-panel" data-id="digital-payments">
+                    <i class="uil uil-shield-check"></i>
+                    <h4>Transparent Digital Payments</h4>
+                </div>
+                <div class="feature-card glass-panel" data-id="tools-rental">
+                    <i class="uil uil-wrench"></i>
+                    <h4>Tools Rental Ecosystem</h4>
+                </div>
+                <div class="feature-card glass-panel" data-id="independent-marketing">
+                    <i class="uil uil-megaphone"></i>
+                    <h4>Independent Marketing</h4>
+                </div>
+                <div class="feature-card glass-panel" data-id="multilingual">
+                    <i class="uil uil-language"></i>
+                    <h4>Multilingual Support</h4>
+                </div>
+                <div class="feature-card glass-panel" data-id="online-store">
+                    <i class="uil uil-store"></i>
+                    <h4>Online Store</h4>
+                </div>
+                <div class="feature-card glass-panel" data-id="govt-yojnas">
+                    <i class="uil uil-file-alt"></i>
+                    <h4>Government Yojnas</h4>
+                </div>
+                <div class="feature-card glass-panel" data-id="advertisements">
+                    <i class="uil uil-monitor"></i>
+                    <h4>Advertisements</h4>
+                </div>
+                <div class="feature-card glass-panel" data-id="gi-scanner">
+                    <i class="uil uil-focus"></i>
+                    <h4>GI Scanner</h4>
+                    <p style="margin-top: 10px; font-size: 0.9rem; color: var(--text-muted);">Provides live Mandi prices</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive India Map -->
+    <section class="section map-section" id="map">
+        <div class="container reveal">
+            <div class="section-header center">
+                <span class="accent-tag">Interactive</span>
+                <h2 class="glow-heading">Explore GI Products by Region</h2>
+            </div>
+            
+            <div class="map-container-wrapper">
+                <!-- Controls: Search and Filter -->
+                <div class="map-controls glass-panel">
+                    <div class="control-group">
+                        <i class="uil uil-search"></i>
+                        <input type="text" id="state-search" placeholder="Search by State..." />
+                    </div>
+                    <div class="control-group">
+                        <i class="uil uil-filter"></i>
+                        <select id="category-filter">
+                            <option value="all">All Categories</option>
+                            <option value="agriculture">Agriculture</option>
+                            <option value="handicraft">Handicraft</option>
+                            <option value="textile">Textile</option>
+                            <option value="manufactured">Manufactured</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="map-layout">
+                    <!-- Map SVG Container -->
+                    <div id="india-map-container">
+                        <!-- SVG will be injected here by script.js -->
+                    </div>
+
+                    <!-- Floating Card / Info Panel -->
+                    <div id="gi-info-panel" class="glass-panel hidden">
+                        <div class="panel-header">
+                            <h3 id="panel-state-name">Select a State</h3>
+                            <button id="close-panel-btn"><i class="uil uil-times"></i></button>
+                        </div>
+                        <div class="panel-body">
+                            <ul id="gi-product-list" class="gi-list">
+                                <li class="empty-state">Click on a highlighted state to see its GI products.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Tooltip for Hover -->
+                <div id="map-tooltip" class="map-tooltip hidden"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Impact -->
+    <section class="section global-impact" id="global">
+        <div class="container reveal">
+            <div class="section-header center">
+                <span class="accent-tag">Global Reach</span>
+                <h2 class="glow-heading">From Local Roots to Global Reach</h2>
+            </div>
+            <div class="global-content glass-panel" style="text-align: center;">
+                <p style="font-size: 1.1rem; max-width: 800px; margin: 0 auto 2rem;">Bhumidhara is not just a marketplace, it is a movement to take India’s GI products to the global stage. By connecting producers directly with buyers and ensuring transparency, the platform empowers local communities and creates global opportunities.</p>
+                <div class="grid-2" style="max-width: 600px; margin: 0 auto;">
+                    <div class="stat-box">
+                        <h3 style="font-size: 3rem; color: var(--gold); margin-bottom: 0.5rem;">650+</h3>
+                        <p>GI Products</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3 style="font-size: 3rem; color: var(--gold); margin-bottom: 0.5rem;">28+</h3>
+                        <p>States Covered</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Bhumidhara -->
+    <section class="section why-bhumidhara" id="why">
+        <div class="container reveal">
+            <div class="section-header right">
+                <span class="accent-tag">The Need</span>
+                <h2 class="glow-heading">Why Bhumidhara?</h2>
+            </div>
+            <div class="grid-2">
+                <div class="problem-card glass-panel floating">
+                    <h3 style="color: #ff4d4d; margin-bottom: 1.5rem;"><i class="uil uil-times-circle"></i> Problems</h3>
+                    <ul style="list-style: none;">
+                        <li style="margin-bottom: 1rem;"><i class="uil uil-arrow-right" style="color: var(--text-muted);"></i> Middlemen reduce farmer profit</li>
+                        <li style="margin-bottom: 1rem;"><i class="uil uil-arrow-right" style="color: var(--text-muted);"></i> Lack of price transparency</li>
+                        <li><i class="uil uil-arrow-right" style="color: var(--text-muted);"></i> GI products lack visibility</li>
+                    </ul>
+                </div>
+                <div class="solution-card glass-panel floating delay-1">
+                    <h3 style="color: var(--green-accent); margin-bottom: 1.5rem;"><i class="uil uil-check-circle"></i> Solutions</h3>
+                    <ul style="list-style: none;">
+                        <li style="margin-bottom: 1rem;"><i class="uil uil-arrow-right" style="color: var(--gold);"></i> Direct producer-to-buyer model</li>
+                        <li style="margin-bottom: 1rem;"><i class="uil uil-arrow-right" style="color: var(--gold);"></i> Real-time price awareness</li>
+                        <li><i class="uil uil-arrow-right" style="color: var(--gold);"></i> Transparent digital ecosystem</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Section -->
+    <section class="section future-section" id="future">
+        <div class="container reveal center">
+            <div class="section-header">
+                <span class="accent-tag">Beyond Today</span>
+                <h2 class="glow-heading" style="text-align: center;">The Future of GI Commerce Starts Here</h2>
+            </div>
+            <div class="glass-panel" style="max-width: 800px; margin: 0 auto;">
+                <p style="font-size: 1.1rem; line-height: 1.8;">Bhumidhara is building a next-generation digital ecosystem where tradition meets technology. By integrating transparency, innovation, and accessibility, we are redefining how GI products are discovered, valued, and traded.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tagline Section -->
+    <section class="section tagline-section">
+        <div class="container reveal center">
+            <h2 class="bold-statement glow-text" style="font-size: 3.5rem;">Rooted in Earth, Engineered for the Future.</h2>
+        </div>
+    </section>
+
+    <!-- Innovation Modal -->
+    <div id="innovation-modal" class="modal-overlay hidden">
+        <div class="modal-content glass-panel">
+            <button id="close-modal-btn" class="modal-close"><i class="uil uil-times"></i></button>
+            <div class="modal-header">
+                <div class="modal-icon-wrapper"><i id="modal-icon" class="uil uil-layers"></i></div>
+                <h3 id="modal-title" class="glow-heading">Feature Title</h3>
+            </div>
+            <div class="modal-body">
+                <div class="modal-section">
+                    <h4>Description</h4>
+                    <p id="modal-desc">...</p>
+                </div>
+                <div class="modal-section">
+                    <h4>Why We Adopted This Idea</h4>
+                    <p id="modal-why">...</p>
+                </div>
+                <div class="modal-section">
+                    <h4>Usability</h4>
+                    <p id="modal-usability">...</p>
+                </div>
+                <div class="modal-section">
+                    <h4>Impact on Local People</h4>
+                    <p id="modal-impact">...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Online Store Modal -->
+    <div id="store-modal" class="modal-overlay hidden store-modal-overlay">
+        <div class="store-content glass-panel">
+            <button id="close-store-btn" class="modal-close"><i class="uil uil-times"></i></button>
+            <div class="store-header">
+                <h2 class="glow-heading"><i class="uil uil-shopping-bag"></i> GI Market</h2>
+                <div class="store-controls">
+                    <div class="control-group">
+                        <i class="uil uil-search"></i>
+                        <input type="text" id="store-search" placeholder="Search products..." />
+                    </div>
+                    <div class="control-group">
+                        <i class="uil uil-filter"></i>
+                        <select id="store-category-filter">
+                            <option value="all">All Categories</option>
+                            <option value="Agriculture">Agriculture</option>
+                            <option value="Handicraft">Handicraft</option>
+                            <option value="Textile">Textile</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="store-grid" id="store-grid">
+                <!-- Products injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Cart Drawer Overlay -->
+    <div id="cart-overlay" class="cart-overlay hidden"></div>
+
+    <!-- Cart Drawer -->
+    <div id="cart-drawer" class="cart-drawer">
+        <div class="cart-drawer-header">
+            <h3><i class="uil uil-shopping-cart"></i> Your Cart</h3>
+            <button id="close-cart-btn" class="modal-close" style="position:static;"><i class="uil uil-times"></i></button>
+        </div>
+        <div id="cart-items-container" class="cart-items-container">
+            <div class="cart-empty-state">
+                <i class="uil uil-shopping-bag" style="font-size:3rem; color: var(--text-muted);"></i>
+                <p>Your cart is empty.</p>
+                <p style="font-size:0.85rem;">Browse the GI Market and add items!</p>
+            </div>
+        </div>
+        <div class="cart-drawer-footer" id="cart-footer">
+            <div class="cart-summary-row">
+                <span>Subtotal</span>
+                <span id="cart-subtotal">₹0</span>
+            </div>
+            <div class="cart-summary-row" style="color: var(--green-accent); font-size:0.85rem;">
+                <span>Shipping</span>
+                <span>Free</span>
+            </div>
+            <hr style="border-color: rgba(255,255,255,0.08); margin: 0.8rem 0;">
+            <div class="cart-summary-row cart-total-row">
+                <span>Total</span>
+                <span id="cart-total">₹0</span>
+            </div>
+            <button id="cart-checkout-btn" class="buy-btn" style="width:100%; margin-top:1.2rem; padding:1rem; font-size:1rem;">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Product Detail Modal -->
+    <div id="product-detail-modal" class="modal-overlay hidden" style="z-index: 4000;">
+        <div class="modal-content glass-panel product-detail-content">
+            <button id="close-detail-btn" class="modal-close"><i class="uil uil-times"></i></button>
+            <div class="detail-grid">
+                <div class="detail-image-col">
+                    <img id="detail-image" src="" alt="Product">
+                    <span id="detail-tag" class="product-tag"></span>
+                </div>
+                <div class="detail-info-col">
+                    <h2 id="detail-title" class="glow-heading" style="font-size: 2rem; margin-bottom: 0.5rem;"></h2>
+                    <p class="authenticity-note" style="color: var(--green-accent); font-weight: 600; margin-bottom: 1rem;"><i class="uil uil-check-circle"></i> 100% Authentic GI Certified</p>
+                    <p class="origin-note" style="color: var(--text-muted); margin-bottom: 1.5rem;"><i class="uil uil-map-marker"></i> Origin: <span id="detail-origin"></span></p>
+                    <div class="detail-price" id="detail-price" style="font-size: 1.8rem; color: var(--gold); font-family: var(--font-heading); font-weight: 700; margin-bottom: 1.5rem;"></div>
+                    <div class="detail-desc" style="margin-bottom: 2rem;">
+                        <h4 style="color: var(--text-main); margin-bottom: 0.5rem;">Description</h4>
+                        <p id="detail-description" style="color: var(--text-muted); line-height: 1.6;"></p>
+                    </div>
+                    <div class="detail-actions">
+                        <button id="detail-buy-btn" class="buy-btn" style="width: 100%; margin-bottom: 1rem; padding: 1rem; font-size: 1.1rem;">Buy Now</button>
+                        <button id="detail-cart-btn" class="secondary-btn" style="width: 100%; padding: 1rem; font-size: 1.1rem; background: transparent; border: 1px solid var(--text-muted); color: var(--text-light); border-radius: 30px; cursor: pointer; transition: all 0.3s;">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div id="checkout-modal" class="modal-overlay hidden" style="z-index: 5000;">
+        <div class="modal-content glass-panel checkout-content" style="max-width: 800px;">
+            <button id="close-checkout-btn" class="modal-close"><i class="uil uil-times"></i></button>
+            <div class="modal-header">
+                <div class="modal-icon-wrapper"><i class="uil uil-shopping-cart"></i></div>
+                <h3 class="glow-heading">Secure Checkout</h3>
+            </div>
+            <div class="checkout-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                <div class="checkout-form">
+                    <h4 style="margin-bottom: 1rem; color: var(--gold);">Shipping Details</h4>
+                    <form id="checkout-form" style="display: flex; flex-direction: column; gap: 1rem;">
+                        <div class="form-group" style="display: flex; flex-direction: column; gap: 0.5rem;">
+                            <label style="color: var(--text-muted); font-size: 0.9rem;">Full Name</label>
+                            <input type="text" required placeholder="Enter your full name" style="background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); color: white; padding: 0.8rem; border-radius: 8px; font-family: inherit; outline: none;">
+                        </div>
+                        <div class="form-group" style="display: flex; flex-direction: column; gap: 0.5rem;">
+                            <label style="color: var(--text-muted); font-size: 0.9rem;">Phone Number</label>
+                            <input type="tel" required placeholder="Enter your phone number" style="background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); color: white; padding: 0.8rem; border-radius: 8px; font-family: inherit; outline: none;">
+                        </div>
+                        <div class="form-group" style="display: flex; flex-direction: column; gap: 0.5rem;">
+                            <label style="color: var(--text-muted); font-size: 0.9rem;">Delivery Address</label>
+                            <textarea required placeholder="Enter full address" rows="3" style="background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); color: white; padding: 0.8rem; border-radius: 8px; font-family: inherit; outline: none; resize: none;"></textarea>
+                        </div>
+                        <div class="form-group" style="display: flex; flex-direction: column; gap: 0.5rem;">
+                            <label style="color: var(--text-muted); font-size: 0.9rem;">Quantity</label>
+                            <input type="number" id="checkout-qty" value="1" min="1" required style="background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); color: white; padding: 0.8rem; border-radius: 8px; font-family: inherit; outline: none;">
+                        </div>
+                        <div class="form-group" style="display: flex; flex-direction: column; gap: 0.5rem;">
+                            <label style="color: var(--text-muted); font-size: 0.9rem;">Payment Method</label>
+                            <select required style="background: rgba(0,0,0,0.3); border: 1px solid rgba(255,255,255,0.1); color: white; padding: 0.8rem; border-radius: 8px; font-family: inherit; outline: none;">
+                                <option value="upi" style="background: var(--bg-dark);">UPI (GPay, PhonePe, Paytm)</option>
+                                <option value="card" style="background: var(--bg-dark);">Credit / Debit Card</option>
+                                <option value="cod" style="background: var(--bg-dark);">Cash on Delivery</option>
+                            </select>
+                        </div>
+                    </form>
+                </div>
+                <div class="checkout-summary">
+                    <h4 style="margin-bottom: 1rem; color: var(--gold);">Order Summary</h4>
+                    <div class="summary-card" style="background: rgba(0,0,0,0.3); padding: 1.5rem; border-radius: 12px; border: 1px solid rgba(255,255,255,0.05);">
+                        <div id="checkout-items-list" style="max-height: 180px; overflow-y: auto; margin-bottom: 1rem;"></div>
+                        <div class="summary-row" style="display: flex; justify-content: space-between; margin-bottom: 0.8rem; color: var(--text-muted);">
+                            <span>Shipping</span>
+                            <span style="color: var(--green-accent);">Free</span>
+                        </div>
+                        <hr style="border-color: rgba(255,255,255,0.1); margin: 1rem 0;">
+                        <div class="summary-row total" style="display: flex; justify-content: space-between; font-size: 1.2rem; font-weight: 700; color: var(--gold);">
+                            <span>Total Amount</span>
+                            <span id="checkout-total">₹0</span>
+                        </div>
+                    </div>
+                    <button id="confirm-order-btn" class="buy-btn" style="width: 100%; margin-top: 1.5rem; padding: 1rem;">Confirm Order</button>
+                    <button id="cancel-order-btn" class="secondary-btn" style="width: 100%; margin-top: 0.8rem; padding: 1rem; background: transparent; border: 1px solid var(--text-muted); color: var(--text-light); border-radius: 30px; cursor: pointer; transition: all 0.3s;">Cancel</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="logo-text footer-logo">Bhumidhara</div>
+                <p>&copy; 2026 Bhumidhara. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
